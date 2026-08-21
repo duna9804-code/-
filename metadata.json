@@ -1,0 +1,8 @@
+{
+  "name": "뻔뻔한 화학 교실 (Chemistry Hub)",
+  "description": "고등학교 2학년 화학교사 장광익 선생님의 화학 스마트 포털: 3D 인터랙티브 시뮬레이션, 기출문제 자료실 및 AI 타이머 모의고사(학교종소리 알림), 질문 게시판(AI 시뮬레이션 즉시 생성), 화학 시사 이슈, 수업 후기 및 학생 연구소",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

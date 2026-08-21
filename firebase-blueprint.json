@@ -1,0 +1,97 @@
+{
+  "entities": {
+    "users": {
+      "title": "User Profiles",
+      "description": "Registered students and teachers",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "studentId": { "type": "string" },
+        "classNum": { "type": "string" },
+        "role": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid", "email"]
+    },
+    "reports": {
+      "title": "Lab Reports",
+      "description": "Student experiment and inquiry reports submitted",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "userName": { "type": "string" },
+        "studentId": { "type": "string" },
+        "title": { "type": "string" },
+        "chapter": { "type": "string" },
+        "topic": { "type": "string" },
+        "hypothesis": { "type": "string" },
+        "experimentProcess": { "type": "string" },
+        "results": { "type": "string" },
+        "conclusion": { "type": "string" },
+        "fileUrl": { "type": "string" },
+        "fileName": { "type": "string" },
+        "status": { "type": "string" },
+        "teacherFeedback": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["userId", "title", "chapter", "topic"]
+    },
+    "gallery": {
+      "title": "Student Showcase Gallery",
+      "description": "Outstanding experiment reports and creative chemistry projects",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "studentId": { "type": "string" },
+        "chapter": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "keyFindings": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "likes": { "type": "number" },
+        "likedUsers": { "type": "array", "items": { "type": "string" } },
+        "badge": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["title", "author", "chapter"]
+    },
+    "comments": {
+      "title": "Gallery Comments",
+      "description": "Supportive peer comments and teacher reviews on gallery items",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "galleryId": { "type": "string" },
+        "userId": { "type": "string" },
+        "userName": { "type": "string" },
+        "studentId": { "type": "string" },
+        "content": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["galleryId", "userId", "content"]
+    },
+    "quizSubmissions": {
+      "title": "Quiz Submissions and Wrong Answers",
+      "description": "Saved test results and review notes for students",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "quizTitle": { "type": "string" },
+        "chapter": { "type": "string" },
+        "score": { "type": "number" },
+        "totalQuestions": { "type": "number" },
+        "incorrectQuestionIds": { "type": "array", "items": { "type": "string" } },
+        "submittedAt": { "type": "string" }
+      },
+      "required": ["userId", "quizTitle", "score"]
+    }
+  }
+}
